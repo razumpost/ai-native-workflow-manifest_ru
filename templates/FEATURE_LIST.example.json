@@ -1,0 +1,10 @@
+[
+  {
+    "id": "F001",
+    "title": "Example work item",
+    "state": "not_started",
+    "postcondition": "",
+    "verification": "",
+    "evidence": null
+  }
+]
